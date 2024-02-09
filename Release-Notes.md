@@ -1,0 +1,42 @@
+**1.4.1** 
+
+* Update TOC for 10.2.5
+
+**1.4.0** 
+
+* Fixed an issue with Catalyst Charges not updating. Closes https://github.com/Dreamlogic22/TherapyWeeklyRewards/issues/2.
+
+**1.3.1**
+
+* Fixed Titan Panel support
+
+**1.3
+
+* Added Catalyst charge display
+* Updated reward display for Mythic Plus to show the keystone level. Closes https://github.com/Dreamlogic22/TherapyWeeklyRewards/issues/1#issue-2003437222.
+
+**1.2**
+
+* Update TOC for 10.2.0.
+
+**1.1.1**
+
+* Update TOC for 10.1.7.
+
+**1.1**
+
+* Update TOC for 10.1.5.
+
+**1.0.2**
+
+* Update TOC for 10.1.0.
+
+**1.0.1**
+
+* Update TOC for 10.0.7.
+
+**1.0**
+
+* Collecting rewards from the Vault should now instantly refresh the display.
+* Fix a display issue with available raid rewards not reporting the correct instance.
+* Remove an unwanted dependency on ElvUI.
