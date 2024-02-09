@@ -10,7 +10,7 @@
 
 * Fixed Titan Panel support
 
-**1.3
+**1.3**
 
 * Added Catalyst charge display
 * Updated reward display for Mythic Plus to show the keystone level. Closes https://github.com/Dreamlogic22/TherapyWeeklyRewards/issues/1#issue-2003437222.
