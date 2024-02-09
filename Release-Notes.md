@@ -4,7 +4,7 @@
 
 ## Version 1.4.0 
 
-* Fixed an issue with Catalyst Charges not updating. Closes https://github.com/Dreamlogic22/TherapyWeeklyRewards/issues/2.
+* Fixed an issue with Catalyst Charges not updating. Closes [#2](https://github.com/Dreamlogic22/TherapyWeeklyRewards/issues/2).
 
 ## Version 1.3.0
 
@@ -13,7 +13,7 @@
 ## Version 1.2.0
 
 * Added Catalyst charge display
-* Updated reward display for Mythic Plus to show the keystone level. Closes https://github.com/Dreamlogic22/TherapyWeeklyRewards/issues/1#issue-2003437222.
+* Updated reward display for Mythic Plus to show the keystone level. Closes [#1](https://github.com/Dreamlogic22/TherapyWeeklyRewards/issues/1#issue-2003437222).
 
 ## Version 1.0.5
 
